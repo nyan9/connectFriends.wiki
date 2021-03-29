@@ -10,6 +10,7 @@ POST /api/session - Sign in
 DELETE /api/session - Sign out
 
 Match
+
 Get /api/match - Index of all matches 
 Show /api/match/:matchId - Show specific match
 Post /api/match/ - Create new match
